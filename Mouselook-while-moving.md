@@ -1,4 +1,4 @@
-Open the configuration panel (`/mh`), go to "Advanced" → "Lua Chunk" and replace all text with this code:
+Open the configuration panel (`/mh`), go to "Advanced" -> "Lua Chunk" and replace all text with this code:
 
 ```lua
 local movements = {
