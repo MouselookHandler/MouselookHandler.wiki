@@ -1,0 +1,1 @@
+I love this addon, but is there a way to bind to right click. Really what I want is the original behaviour, to rotate using right click but just without the holding, only toggle. 
